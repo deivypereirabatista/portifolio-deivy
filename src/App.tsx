@@ -10,7 +10,7 @@ export function App() {
           Portfólio v2 · Em construção
         </span>
 
-        <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+        <h1 className="text-4xl font-extrabold tracking-tight text-texto sm:text-5xl">
           {perfil.nome}
         </h1>
 
@@ -18,7 +18,7 @@ export function App() {
           {perfil.fraseDestaque}
         </p>
 
-        <p className="text-sm text-slate-500">
+        <p className="text-sm text-texto/75">
           Base pronta com React, TypeScript e Tailwind CSS v4 · {projetos.length} projetos carregados.
         </p>
       </Container>

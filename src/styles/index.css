@@ -33,7 +33,17 @@
 }
 
 @theme {
-  --font-sans: "Carbona", ui-sans-serif, system-ui, sans-serif;
+  /* Cores */
+  --color-fundo: #F5F1E8;
+  --color-superficie: #FDFBF7;
+  --color-texto: #14161A;
+  --color-primaria: #1E49E2;
+  --color-terracota: #C85A28;
+
+  /* Fontes */
+  --font-sans: "Plus Jakarta Sans", "Carbona", ui-sans-serif, system-ui, sans-serif;
+  --font-destaque: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }
 
 @layer base {
@@ -48,6 +58,6 @@
   }
 
   body {
-    @apply bg-slate-950 font-sans text-slate-100 antialiased overflow-x-hidden;
+    @apply bg-fundo font-sans text-texto antialiased overflow-x-hidden;
   }
 }
